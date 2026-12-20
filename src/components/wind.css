@@ -1,0 +1,43 @@
+.wind-window{position:absolute;inset:0;overflow:hidden;container-type:size;pointer-events:none}
+.wind-layer{position:absolute}
+.rooftop .wind-window{left:14%}
+.rooftop .wind-layer{width:max(100cqw,150cqh);aspect-ratio:1.5;left:70%;top:48%;transform:translate(-70%,-48%)}
+.station .wind-layer{width:max(100cqw,200cqh);aspect-ratio:2;left:42%;bottom:0;transform:translateX(-42%)}
+.anime-frame .wind-layer :is(img,svg){width:100%;height:100%;inset:0;position:absolute;mask-image:none}
+@media(min-width:801px) and (max-width:1080px){
+.rooftop .wind-window{left:7%}
+.rooftop .wind-layer{left:60%;top:50%;transform:translate(-60%,-50%)}
+}
+@media(max-width:950px){
+.station .wind-window{top:auto;height:min(85vw,665px);mask-image:linear-gradient(transparent,#000 38%)}
+.station .wind-layer{left:31%;transform:translateX(-31%)}
+}
+@media(max-width:800px){
+.rooftop .wind-window{left:0}
+.rooftop .wind-layer{left:75%;top:50%;transform:translate(-75%,-50%)}
+}
+[data-style=moonlit] .site-nav a:before{content:'✦';position:absolute;top:-6px;left:calc(50% - 6px);color:#ffe2a6;font-size:14px;opacity:0;transform:translateY(6px) scale(.1);text-shadow:0 0 10px #fc80af}
+[data-style=moonlit] .site-nav a:is([aria-current],:focus-visible,:hover):before{opacity:1;transform:translateY(0) rotate(90deg)}
+[data-style=moonlit] .site-nav a:after{background:linear-gradient(90deg,transparent,#ff9fd5,#fff5bd,#ff9fd5,transparent);box-shadow:0 2px 14px #ff76b970}
+[data-style=moonlit] :is(.project-card,.skill-card,.certificate-card){position:relative;overflow:hidden}
+[data-style=moonlit] :is(.project-card,.skill-card,.certificate-card):before{content:'';position:absolute;pointer-events:none;z-index:4;inset:0;background:linear-gradient(112deg,transparent 30%,#ffbdea20 45%,#ffeafa43 49%,#fff1fb11 51%,transparent 60%);transform:translateX(-135%)}
+[data-style=moonlit] .portfolio-page :is(.project-card,.skill-card,.certificate-card):is(:hover,:focus-within){border-color:#e29bdc;box-shadow:0 12px 35px #10021985,0 0 26px #ff91c62b}
+[data-style=moonlit] :is(.project-card,.skill-card):after{background:radial-gradient(220px circle at var(--glint,50% 50%),#fd86d433,transparent)}
+[data-style=moonlit] .project-card h3:after{content:'✧';display:inline-block;color:#ffb0d5;margin-left:.38em;opacity:0;transform:scale(.15) rotate(-45deg)}
+[data-style=moonlit] .project-card:is(:hover,:focus-within) h3:after{opacity:1;transform:scale(.85) rotate(0)}
+@media(prefers-reduced-motion:no-preference){
+[data-style=moonlit] .site-nav a:before,[data-style=moonlit] .project-card h3:after{transition:transform .46s cubic-bezier(.17,1.5,.4,1),opacity .25s}
+[data-style=moonlit] :is(.project-card,.skill-card,.certificate-card):is(:hover,:focus-within):before{animation:moonflash .92s ease-out both}
+[data-style=moonlit] .site-header .brand:hover svg{animation:leap .58s ease-out}
+[data-style=moonlit] .site-nav.is-open a{animation:navrise .4s ease-out both}
+[data-style=moonlit] .site-nav.is-open a:nth-child(2){animation-delay:45ms}
+[data-style=moonlit] .site-nav.is-open a:nth-child(3){animation-delay:90ms}
+[data-style=moonlit] .site-nav.is-open a:nth-child(4){animation-delay:135ms}
+[data-style=moonlit] .site-nav.is-open a:nth-child(5){animation-delay:180ms}
+[data-style=moonlit] .site-nav.is-open a:nth-child(6){animation-delay:225ms}
+[data-style=moonlit] .skill-card:hover .skill-card__icon{animation:leap .58s ease-out}
+}
+@keyframes moonflash{to{transform:translateX(135%)}}
+@keyframes navrise{from{opacity:0;transform:translate(-14px,5px)}to{opacity:1;transform:none}}
+@keyframes leap{30%{transform:translateY(-6px) rotate(-10deg)}65%{transform:translateY(2px) rotate(6deg)}}
+@media(max-width:800px){[data-style=moonlit] .site-nav a:before{left:auto;right:14px;top:12px}}

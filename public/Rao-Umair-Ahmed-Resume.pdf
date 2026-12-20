@@ -1,0 +1,71 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1961 >>
+stream
+BT
+/F1 11 Tf
+50 755 Td
+15 TL
+/F2 16 Tf (RAO UMAIR AHMED) Tj T*
+/F1 10 Tf (AI Security, Systems & Full-Stack Engineer) Tj T*
+(Rawalpindi / Islamabad, PK | raoumair554@gmail.com | github.com/RaoUmair55 | raoumair.me) Tj T*
+(--------------------------------------------------------------------------------------------) Tj T*
+(EDUCATION) Tj T*
+(B.S. in Computer Science \(7th Semester\) - Air University, Islamabad \(Expected 2027\)) Tj T*
+(Focus: Deep Learning, Operating Systems, Parallel & Distributed Computing, Software Architecture) Tj T*
+() Tj T*
+(EXPERIENCE) Tj T*
+(Security Operations Center \(SOC\) Analyst Intern) Tj T*
+(- Deployed Wazuh SIEM lab infrastructure and configured Linux/Windows endpoint agents.) Tj T*
+(- Monitored live security telemetry and authored custom XML behavioral detection rules.) Tj T*
+() Tj T*
+(SELECTED WORK) Tj T*
+(1. AI Online Exam Proctoring Desktop App \(FYP\)) Tj T*
+(   Electron.js, YOLOv8 / ONNX, MediaPipe, WebRTC VAD, Speaker Embeddings) Tj T*
+(2. Wazuh SIEM Enterprise Threat Detection Lab) Tj T*
+(   Wazuh SIEM, Linux / Windows Agents, Custom XML Rules, Log Triage) Tj T*
+(3. Deepfake & Acoustic Sensing Detection Pipeline) Tj T*
+(   Python, PyTorch, Spectrogram Analysis, Google Colab) Tj T*
+(4. Distributed ML Inference & OS Kernel Simulator Suite) Tj T*
+(   C++, Distributed Inference, Multithreading / Mutex, Bankers Algorithm, CPU Scheduling) Tj T*
+() Tj T*
+(TECHNICAL ARSENAL) Tj T*
+(01 // CYBERSECURITY & SOC: Wazuh SIEM, Kali Linux, Penetration Testing, Incident Triage, Bash) Tj T*
+(02 // AI & COMPUTER VISION: Python, PyTorch, YOLOv8, ONNX Runtime, OpenCV, MediaPipe, RAG) Tj T*
+(03 // FULL-STACK & SYSTEMS: C++, JavaScript \(ES6+\), React, Node.js, Express, Electron.js, MongoDB) Tj T*
+() Tj T*
+(VERIFIED CREDENTIALS) Tj T*
+(- Google Cybersecurity Certificate | CompTIA PenTest+ ce Training) Tj T*
+(- IT Specialist - JavaScript \(Pearson VUE / Certiport\) | Full-Stack Web Development \(NAVTTC\)) Tj T*
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000002264 00000 n 
+0000002334 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+2409
+%%EOF

@@ -1,0 +1,86 @@
+.style-switch{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-size:13px;font-weight:600;min-height:42px;border:1px solid var(--line-strong);background:var(--surface);color:var(--ink);border-radius:26px;padding:0 15px;transition:background .25s,border-color .25s}
+.style-switch svg{color:var(--accent)}
+.style-switch:hover{border-color:var(--accent);background:var(--blue-wash)}
+@media(min-width:801px) and (max-width:1140px){.portfolio-page .site-header__inner{padding-inline:3%;gap:12px}.portfolio-page .site-nav{gap:13px}.portfolio-page .site-header__actions{gap:4px}.portfolio-page .header-contact{display:none}.site-nav .mobile-contact{display:inline-flex}}
+@media(min-width:801px) and (max-width:935px){.site-header .brand__name{display:none}.portfolio-page .site-nav{gap:10px}}
+@media(max-width:550px){.portfolio-page .site-header__actions{gap:1px}.portfolio-page .site-header__inner{gap:4px;padding-inline:3%}.portfolio-page .header-contact{display:none}.style-switch{font-size:12px;gap:4px;padding:0 10px}.portfolio-page .site-header .brand{gap:5px}.portfolio-page .site-header .brand__name{font-size:14px}}
+@media(max-width:365px){.portfolio-page .site-header .brand__name{display:none}}
+[data-style=moonlit]{--page:#100e23;--surface:#1b1734;--surface-soft:#17132c;--surface-raised:#292042;--blue:#ffb0d5;--accent:#ffb0d5;--ink:#fff5f4;--ink-soft:#efdbef;--ink-muted:#c5b5d4;--blue-wash:#3c2448;--line:#392b51;--line-strong:#655078;--violet-wash:#352452;--green-wash:#163743;--font-heading:Georgia,serif}
+[data-style=moonlit] .portfolio-page{background:radial-gradient(ellipse 65% 680px at 85% 290px,#32214d,transparent),var(--page)}
+[data-style=moonlit] .site-header{background:#100e23dd;border-color:#bd88da30}
+[data-style=moonlit] .brand__name{font:italic 23px Georgia,serif}
+[data-style=moonlit] .portfolio-page .hero-copy h1,[data-style=moonlit] .portfolio-page .section-wrap h2{font-family:Georgia,'Times New Roman',serif;font-weight:400;letter-spacing:-.055em}
+[data-style=moonlit] .portfolio-page .hero-copy h1{font-size:clamp(68px,8.5vw,126px);line-height:.89}
+[data-style=moonlit] .hero-copy h1 em{font-style:italic;color:var(--accent)}
+[data-style=moonlit] .hero-section:before{background-image:radial-gradient(1px 1px at 13px 21px,#ffaaff75,transparent),radial-gradient(1px 1px at 47px 83px,#fff9,transparent);background-size:137px 121px,183px 157px}
+[data-style=moonlit] .portfolio-page .button--primary{background:#ffd5e5;color:#25122a;border-color:#ffd5e5;box-shadow:0 5px 27px #ff94c122}
+[data-style=moonlit] .portfolio-page .section-wrap:not(#contact){background:radial-gradient(ellipse at 0 0,#35234a70,transparent 59%),linear-gradient(140deg,#1b1531,#100e23);border-radius:36px;margin-block:26px;border:1px solid #be8cde22}
+[data-style=moonlit] .section-wrap:not(#contact) h2:after{content:'✦';font:normal .42em Georgia;vertical-align:top;color:#ffb6d8;margin-left:14px}
+[data-style=moonlit] .portfolio-page :is(.project-card,.skill-card,.certificate-card,.academic-card,.research-interests,.research-tracks){border:1px solid #7254897a;border-radius:24px;background:linear-gradient(148deg,#312448d9,#19162f);box-shadow:0 14px 32px #09051a40}
+[data-style=moonlit] .portfolio-page :is(.project-card,.skill-card,.academic-card) h3{font:400 26px/1.15 Georgia,serif;letter-spacing:-.02em;color:#fff2ed}
+[data-style=moonlit] .portfolio-page :is(.skill-tags,.technology-list) li{background:#120f26aa;border-color:#574467;border-radius:24px}
+[data-style=moonlit] .portfolio-page .project-filters button.is-active{background:var(--accent);color:#160821}
+[data-style=moonlit] .portfolio-page #contact,[data-style=moonlit] .portfolio-page .site-footer{--page:#110c25;--ink:#fff4f7;--ink-soft:#f2ddef;--ink-muted:#d0bedf;--accent:#ffb4d8;--blue:#ffb4d8;background:#0d0a1c}
+[data-style=moonlit] .portfolio-page #contact{background:radial-gradient(ellipse at 37% 82%,#622b66,transparent 39%),linear-gradient(#110e23,#201b41 55%,#0d0a1c)}
+[data-style=moonlit] #contact:before{background:linear-gradient(transparent 65%,#0d0a1c);z-index:-1}
+[data-style=moonlit] #contact:after{display:none}
+[data-style=moonlit] #contact .contact-form{background:linear-gradient(135deg,#4a425e77,#24182f9e);border-color:#d59fcd55}
+[data-style=moonlit] #contact .contact-form :is(input,textarea){background:#1d152e80;border-color:#765974}
+[data-style=moonlit] .portfolio-page .assistant-fab{background:#302044;color:#ffdfed}
+@media(max-width:800px){
+[data-style=moonlit] .portfolio-page .hero-copy h1{font-size:clamp(62px,16vw,98px)}
+[data-style=moonlit] .portfolio-page .section-wrap:not(#contact){border-radius:22px;margin-block:12px}
+}
+[data-style=moonlit] .portfolio-page .hero-section{position:relative;width:100%;max-width:none;grid-template-columns:1fr;padding-inline:max(6.5%,calc((100% - 1240px)/2));min-height:clamp(675px,calc(100svh - 80px),930px)}
+[data-style=moonlit] .hero-section .hero-copy{width:48%;max-width:630px}
+[data-style=moonlit] .hero-section .hero-description{max-width:420px;color:#e1d9ee}
+[data-style=moonlit] .hero-section .coordinates,[data-style=moonlit] .hero-section .availability,[data-style=moonlit] .hero-section .hero-socials a{color:#ebdeef}
+[data-style=moonlit] .hero-section .coordinates{border-color:#fbe4fb3b}
+.anime-frame{position:absolute;overflow:hidden;margin:0;isolation:isolate}
+.anime-frame img,.sky-effects,.anime-frame:after{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.anime-frame img{object-fit:cover}
+.anime-frame:after{content:''}
+.rooftop{inset:0;background:#0b1023;z-index:0}
+.rooftop img{left:auto;width:86%;object-position:70% 48%}
+.rooftop:after{background:linear-gradient(90deg,#0b1023 0%,#0b1023 14%,#0b1023ed 24%,#0b1023bf 36%,#0b102310 59%,transparent 78%),linear-gradient(0deg,#100e23 0%,#100e23c4 8%,transparent 29%)}
+[data-style=moonlit] .hero-section .coordinates{z-index:1}
+.anime-frame button{position:absolute;bottom:90px;right:6.5%;border:1px solid #ffdde66e;background:#0a0924bd;width:44px;height:44px;color:#fff;border-radius:50%;display:grid;place-items:center;z-index:3}
+.anime-frame button:hover{background:#592a50}
+.sakura{position:absolute;aspect-ratio:1.65;border-radius:75% 4% 70% 18%;background:linear-gradient(135deg,#fff1f8,#ff82bf 80%);box-shadow:0 0 8px #ff649863;animation:drift linear infinite}
+.shooting-star{width:140px;height:2px;position:absolute;top:8%;left:61%;background:linear-gradient(90deg,#fff9dd,#ff8acc,transparent);filter:drop-shadow(0 0 5px #f495df);animation:comet 9s linear infinite}
+.second-star{top:14%;left:85%;animation-delay:-5s;animation-duration:13s}
+.anime-frame.still .sky-effects i{animation-play-state:paused}
+@keyframes drift{0%{transform:translate(8vw,-24vh) rotate(0);opacity:0}20%,66%{opacity:.85}50%{transform:translate(0,4vh) rotate(130deg) scaleY(.4)}100%{transform:translate(-15vw,34vh) rotate(355deg);opacity:0}}
+@keyframes comet{0%,15%,100%{opacity:0}0%{transform:translate(3vw,-2vw) rotate(-28deg)}4%{opacity:1}15%,100%{transform:translate(-23vw,12vw) rotate(-28deg)}}
+[data-style=moonlit] .portfolio-page #contact{padding-top:75px;padding-bottom:clamp(275px,27vw,520px);background:#090d22}
+[data-style=moonlit] #contact:before{display:none}
+.station{inset:0;background:#090d22}
+.station img{object-position:42% bottom}
+.station:after{background:linear-gradient(#100e23 0%,#080b227a 23%,#080b2244 52%,transparent 72%,transparent 91%,#0d0a1c 100%)}
+.station button{bottom:30px;left:6.5%}
+[data-style=moonlit] #contact .contact-panel{z-index:1}
+[data-style=moonlit] #contact .contact-panel__copy{text-shadow:0 2px 10px #080921,0 0 28px #080921}
+[data-style=moonlit] #contact .contact-form{background:#14132abd;border-color:#ffe7f852}
+[data-style=moonlit] .portfolio-page .site-footer{background:linear-gradient(#0d0a1c,#16122b)}
+[data-style=moonlit] .site-footer .site-footer__inner strong{color:#ffbada}
+[data-style=moonlit] .site-footer .brand__monogram{color:#ffb3d5}
+@media(min-width:801px) and (max-width:1080px){
+.rooftop img{width:93%;object-position:60% 50%}
+.rooftop:after{background:linear-gradient(90deg,#0b1023 8%,#0b1023da 35%,transparent 74%),linear-gradient(0deg,#100e23,transparent 32%)}
+[data-style=moonlit] .hero-section .hero-copy{width:55%}
+}
+@media(max-width:950px){
+.station img{height:min(85vw,665px);top:auto;object-position:31% bottom;mask-image:linear-gradient(transparent,#000 38%)}
+[data-style=moonlit] .portfolio-page #contact{padding-bottom:clamp(235px,39vw,350px)}
+}
+@media(max-width:800px){
+[data-style=moonlit] .portfolio-page .hero-section{padding:0;min-height:0;display:flex;flex-direction:column;align-items:stretch;background:#0b1023}
+[data-style=moonlit] .hero-section .hero-copy{width:auto;padding:38px 6.5% 0}
+.rooftop{position:relative;inset:auto;width:100%;height:clamp(360px,82vw,525px);margin:-30px 0 48px}
+.rooftop img{width:100%;object-position:75% center}
+.rooftop:after{background:linear-gradient(#0b1023,transparent 26%,transparent 84%,#0b1023)}
+.rooftop button{bottom:18px;right:5%}
+[data-style=moonlit] .hero-section .coordinates{height:48px}
+[data-style=moonlit] .portfolio-page .hero-copy h1{font-size:clamp(56px,15vw,90px)}
+}
+@media(max-width:800px){.rooftop button{left:6.5%;right:auto}.rooftop{margin-top:-12px}}
